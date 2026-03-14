@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "event_system_backend": "file:.."
+  }
+}
